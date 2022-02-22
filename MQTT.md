@@ -20,7 +20,7 @@ Base topic set to mksmqtt/__printer_ip__/
 - "printer is now online"
 - "printer is now offline"
 - "client __client_IP__ connected"
-- "client __client_ip__ disconnected"
+- "client __client_IP__ disconnected"
 - "client connected"
 - "client disconnected"
 - "Finished printing"
