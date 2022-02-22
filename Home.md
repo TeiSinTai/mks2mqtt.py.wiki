@@ -19,6 +19,11 @@ Initially, I wanted to create a caching proxy architecture, with cache staleness
 
 With [[MQTT]], I wanted [[Home Assistant]] compatibility, which dictated some of topic layout. Through HA, I can get to Telegram (actually, I use [MQTT2Telegram bridge](https://github.com/extinctpotato/mqtt-telegram-bridge), because I blocked direct Internet access for HA machine), thus receiving notifications about printer status on my phone. 
 
+[[Ideas]]
+
 [[Test-0.1]]
+
+
+
 
 
