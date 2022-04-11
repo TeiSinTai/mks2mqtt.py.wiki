@@ -2,7 +2,8 @@ This project was born from my desire to have more monitoring over new 3d printer
 
 All my tests are done with Flying Bear Reborn.
 
-MKS is, basically, a TCP socket proxy to serial port on printer board, with subset of G-code as language. Standard port is 8080. On port 80 is a web-interface, used for file upload (in a format of POST requests).
+MKS is, basically, a TCP socket proxy to serial port on printer board, with subset of G-code as language. Standard port is 8080. On port 80 is a web-interface, used for file upload (in a format of POST requests). It can be used with curl, for example,
+ `curl -H "Content-Type: application/octet-stream" --data-binary @filename.gcode http://printer.local/upload?X-Filename=filename.gcode`
 
 Testing suggests that MKS is single client oriented, when someone is already connected, additional clients can only work 
 while there is a gap between commands being sent on main channel. Otherwise additional clients are disconnected as data comes from main connection. 
